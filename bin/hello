@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# CLI wrapper to run the project's hello script
+SCRIPT_DIR=$(dirname "$0")
+python3 "$SCRIPT_DIR/../utility/hello.py" "$@"
